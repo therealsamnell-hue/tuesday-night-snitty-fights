@@ -1,20 +1,19 @@
 ---
-publish: false
+publish: true
 tags:
   - NPC
 aliases:
-  - "Vella"
-ancestry: "hin"
-occupation: "Maid"
+  - Vella
+ancestry: hin
+occupation: Maid
 location:
   - "[[Rusty Dragon]]"
   - "[[Sathara]]"
 affiliations:
-  - "The Rusty Dragon"
-  - "Auvendra Kaskar"
-status: "active"
-thumbnail: "z_Images/Vella Bramblewick.png"
-
+  - The Rusty Dragon
+  - Auvendra Kaskar
+status: active
+thumbnail: z_Images/Vella Bramblewick.png
 ---
 
 <div style="display: flex; align-items: flex-start; gap: 20px; flex-wrap: wrap;">

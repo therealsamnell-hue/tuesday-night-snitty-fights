@@ -1,17 +1,16 @@
 ---
-publish: false
+publish: true
 tags:
   - NPC
 aliases:
-  - "Shalelu"
-ancestry: "Sy'tel'quessir (green elf)"
-occupation: "woods scout"
+  - Shalelu
+ancestry: Sy'tel'quessir (green elf)
+occupation: woods scout
 location:
   - "[[Sathara Hinterlands]]"
 affiliations: []
-status: "active"
-thumbnail: "z_Images/Shalelu Andosana.png"
-
+status: active
+thumbnail: z_Images/Shalelu Andosana.png
 ---
 
 <div style="display: flex; align-items: flex-start; gap: 20px; flex-wrap: wrap;">
