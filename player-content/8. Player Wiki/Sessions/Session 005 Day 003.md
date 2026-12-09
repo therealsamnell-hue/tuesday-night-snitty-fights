@@ -32,6 +32,7 @@ Shalelu is able to tell the party the current lay of the land as relates to the 
 |**Seven Tooth**|Vyra's Wood, east of Sathara|Raid Sathara's Drop and rebuild stolen refuse into armor and weapons.|
 |**Laurelwood**|Farther east|Likely the largest tribe, but traditionally held back by feuding families within its ranks.|
 |**The Old Head**|A small island off the Thornwood coast|Their island resembles a decapitated head, giving the tribe its name.|
+
 However, she has seen evidence of cooperation among the tribes, which suggests that one of the current crop of goblin heroes has gained a large measure of influence over them all or, worse, that an outside power has united them. Such unity is never good news for Sathara and its outlying farms. If the goblins answer to one of their own, it might be any of the following:
 
 * [[Big Gugmut.png|Big Gugmut]], an unusually tall and muscular goblin reputed to be the child of a hobgoblin and a wild boar
