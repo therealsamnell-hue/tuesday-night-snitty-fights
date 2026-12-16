@@ -13,7 +13,7 @@ location:
 affiliations:
   - "[[House Kaskar]]"
   - Council of Oligarchs
-status: active
+status: dead
 thumbnail: z_Images/Skouloun Kaskar.png
 ---
 
@@ -40,6 +40,8 @@ thumbnail: z_Images/Skouloun Kaskar.png
 ## Overview
 
 Oligarch Skouloun is a retiring sort who dislikes festivities and large gatherings of people. He largely keeps to himself and tends to his business interests and his role on the Council. Though quite wealthy, perhaps the richest man in Sathara, he prefers a quieter style of ostentation than is common among his peers.
+
+Found dead on [[Session 006 Day 003|the night of Marpenoth 2, 1354]].
 
 ## Background
 
